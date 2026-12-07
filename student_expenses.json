@@ -1,0 +1,10 @@
+{
+    "budget": 150.0,
+    "expenses": [
+        {
+            "name": "KFC Meal",
+            "category": "Food",
+            "amount": 50.0
+        }
+    ]
+}
