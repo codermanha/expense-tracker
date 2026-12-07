@@ -19,7 +19,7 @@ The **Student Everyday Expense Tracker** is a simple Python application designed
 - **Add Expenses:** Records expense name, category (`Food`, `Transport`, `Shopping`, `Entertainment`, `Education`, `Other`), and positive numeric amount (`add_expense()`).
 - **Calculate Total & Balance:** Sums recorded expenses (`calculate_total()`) and computes the remaining balance (`calculate_balance()`), alerting if the daily budget is exceeded.
 - **Persistent JSON Storage:** Saves and retrieves the budget and expense history via `save_expenses()` and `load_expenses()` (`student_expenses.json`).
-- **CLI & Web Interface:** Command-line interface in Phase 2 (`student_expense_tracker_phase2.py`) and Gradio web interface documented in Phase 3 (`student_expense_tracker_phase3.py`).
+- **CLI & Web Interface:** Command-line interface in Phase 2 (`student_expense_tracker_phase2.py`) and Gradio web interface in Phase 3 (`student_expense_tracker_phase3.py`).
 
 ---
 
@@ -31,6 +31,7 @@ The **Student Everyday Expense Tracker** is a simple Python application designed
 | `Phase_2_Implementation_and_Testing.docx` | Phase 2 implementation details, test log, and run instructions |
 | `student_expense_tracker_phase2.py` | Phase 2 command-line Python implementation (`ExpenseTracker` class & CLI) |
 | `Phase_3_Gradio_Application_and_File_Storage.docx` | Phase 3 Gradio interface documentation, JSON storage guide, and screenshots |
+| `student_expense_tracker_phase3.py` | Phase 3 Gradio web application with JSON save/load functionality |
 | `student_expenses.json` | Sample saved expense record matching the Phase 2/3 test case |
 | `Phase_4_Final_Report.docx` | Phase 4 final project report with test evidence, findings, and appendices |
 | `README.md` | Project overview, setup requirements, and run/retrieve instructions |
@@ -64,7 +65,7 @@ python -m pip install gradio
 
 ### Phase 3 — Gradio Web Interface & Save/Retrieve Workflow
 
-> **Note:** Ensure `student_expense_tracker_phase3.py` is placed in the same folder as `student_expenses.json` before running.
+> **Note:** Run from the repository folder so `student_expense_tracker_phase3.py` and `student_expenses.json` are in the same directory.
 
 1. Install Gradio if not already installed:
 
